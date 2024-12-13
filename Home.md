@@ -16,15 +16,13 @@ We used a MATLAB image to .mif converter file to convert our initial game image 
 
 ### Game Module  
 We used gameModule to implement the movement of the character. This module implements a Finite State machine to update the character's position. The idea here was to change the color of the original position of the character to the background color. Increment the character position, and then update the pixel of the new character position to the color of the character. This section of our project is not currently working. Below is an image of what happens when we attempt to move the character. We called this image a "snowflake error".  
-#### Character Movement  
-To move our character our idea was once one of the KEY values were hit we would update the idx_location value by NOT SURE -> “1’b1” and this would move our pixel the direction desired. Then once you exit the directional part of the FSM you enter the Clear part where the value for your last idx_location is changed to the background color black. Then our program would move to the next part of the FSM WRITE which should move the shape_location and then it would write a new pixel updating our pixel location on the VGA screen. You would repeat this process until you get to the goal area at the end of the maze. 
- 
+
 ![image_2_snowflake_error](https://github.com/user-attachments/assets/6537eeb1-e8f2-45d3-a7f1-b10958b57a88)
 
-Video of snowflake error:https://youtube.com/shorts/Mf3VEGRfhZM
-  
-
-We continued to debug the snowflake error and we were not able to fix the bug in our code. The first thing we tried to do was to increase the wait time in our code because we believed our code was running to fast and this caused our program to show the snowflake screen. This method did not solve our issue but instead caused a single pixel to move around our screen very quickly. You can see the video of the pixel moving quickly linked below. 
+Video of snowflake error:https://youtube.com/shorts/Mf3VEGRfhZM   
+ 
+#### Character Movement  
+To move our character our idea was once one of the KEY values were hit we would update the idx_location value by NOT SURE -> “1’b1” and this would move our pixel the direction desired. Then once you exit the directional part of the FSM you enter the Clear part where the value for your last idx_location is changed to the background color black. Then our program would move to the next part of the FSM WRITE which should move the shape_location and then it would write a new pixel updating our pixel location on the VGA screen. You would repeat this process until you get to the goal area at the end of the maze.   
 
 Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
 ### We also used a delay module in our design. This delayed for 10000000 clock cycles so that way the image did not move too fast. This did not help as we still had pixels flying across the screen.  
