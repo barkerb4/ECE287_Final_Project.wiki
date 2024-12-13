@@ -31,7 +31,7 @@ We spent roughly 10 hours attempting to debug this error. We thought this could 
 
 We continued to debug the snowflake error and we were not able to fix the bug in our code. The first thing we tried to do was to increase the wait time in our code because we believed our code was running to fast and this caused our program to show the snowflake screen. This method did not solve our issue but instead caused a single pixel to move around our screen very quickly. You can see the video of the pixel moving quickly linked below. 
 
-
+Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
 
 
 #### Module Maze Solver
