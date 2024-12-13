@@ -37,7 +37,12 @@ After we tried to change the wait time and speed and it wasn't successful we tri
 
 We spent roughly 15 hours attempting to debug these errors. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
 #### Maze Solver
-hkgckc
+Our gameDesign module was the next module we implemented. We coupled this module with an instance of the VGA Driver module in order to attempt to move the character in the bottom left corner. We implemented the use of KEY[1] as move right, KEY[2] as move left and KEY[3] as jump. 
+
+To move our character our idea was once one of the KEY values were hit we would update the idx_location value by NOT SURE -> “1’b1” and this would move our pixel the direction desired. Then once you exit the directional part of the FSM you enter the Clear part where the value for your last idx_location is changed to the background color black. Then our program would move to the next part of the FSM WRITE which should move the shape_location and then it would write a new pixel updating our pixel location on the VGA screen. You would repeat this process until you get to the goal area at the end of the maze. 
+
+In our code we were able to move our pixel for the first cycle and then once we go to move for the second direction our file goes either into a full 
+
 ## Future Directions 
 this is where we can write how someone could potentially fix our project 
 
