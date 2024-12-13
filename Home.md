@@ -32,7 +32,8 @@ Video of snowflake error:https://youtube.com/shorts/Mf3VEGRfhZM
 We continued to debug the snowflake error and we were not able to fix the bug in our code. The first thing we tried to do was to increase the wait time in our code because we believed our code was running to fast and this caused our program to show the snowflake screen. This method did not solve our issue but instead caused a single pixel to move around our screen very quickly. You can see the video of the pixel moving quickly linked below. 
 
 Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
- WRITE ABOUT NEXT STEP BEFORE MAZE, potenially up till he tells us what we were doing wrong friday morning.
+ 
+WRITE ABOUT NEXT STEP BEFORE MAZE, potentially up till he tells us what we were doing wrong friday morning.
 
 We spent roughly 10 hours attempting to debug this error. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
 #### Module Maze Solver
