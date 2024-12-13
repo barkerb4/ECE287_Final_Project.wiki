@@ -8,7 +8,7 @@ We were unable to create our original game design so we began a new project whic
 ## Background Information
 Initially, we wanted to recreate the game 2D platformer Donkey Kong. In a 2D platformer video game a player controls a character navigating a two dimensional environment. This typically involves moving right, left, up, or down. 
 
-Since we could not get the Donkey Kong game to complete we decided to move on and create a maze solver game. You will still be using a two dimensional environment where you move left, right, up and down.
+Since we could not get the Donkey Kong game to work. We decided to move on and create a maze solver game. You will still be using a two dimensional environment where you move left, right, up and down.
 
 ## Design 
 Below is is chromatically listed the order that we created various parts of our projects. References are cited where applicable.  
