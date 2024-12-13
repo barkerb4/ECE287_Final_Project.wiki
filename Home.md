@@ -14,7 +14,8 @@ We used a MATLAB image to .mif converter file to convert our initial game image 
 ![initial_display](https://github.com/user-attachments/assets/d3023127-63e8-47bd-b7e0-bcf235d842f9)
 
 ### Game Module  
-We used gameModule to implement the movement of the character. This module implements a Finite State machine to update the character's position. The idea here was to change the color of the original position of the character to the background color. Increment the character position, and then update the pixel of the new character position to the color of the character. This section of our project is not currently working. Below is an image of what happens when we attempt to move the character.  
+We used gameModule to implement the movement of the character. This module implements a Finite State machine to update the character's position. The idea here was to change the color of the original position of the character to the background color. Increment the character position, and then update the pixel of the new character position to the color of the character. This section of our project is not currently working. Below is an image of what happens when we attempt to move the character.   
+ 
  
 ![image_2_snowflake_error](https://github.com/user-attachments/assets/6537eeb1-e8f2-45d3-a7f1-b10958b57a88)
 
