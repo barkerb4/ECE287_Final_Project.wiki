@@ -39,7 +39,7 @@ In our code we were able to move our pixel for the first cycle and then once we 
 
 Video of maze attempt : https://youtu.be/1HNXlrGg1xA 
 ## Results 
-Write what we were able to complete
+
 ## Potential Solution
 The primary issue with the maze was that the pixel movement did not function as intended. A potential solution would be to continue debugging the idx_location variable and carefully examine its boundaries to ensure there are no invalid memory updates causing the error. This approach could help pinpoint and resolve the underlying issue.
 
