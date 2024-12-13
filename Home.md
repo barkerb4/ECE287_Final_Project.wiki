@@ -21,6 +21,9 @@ We ran into issues updating our character position to make it move right, left a
 
 We spent rougly 10 hours attempting to debug this error. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. 
 
+## Future Directions 
+this is where we can write how someone could potentially fix our project 
+
 
 
 
