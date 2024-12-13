@@ -1,1 +1,0 @@
-Initially, we wanted to recreate the game 2D platformer Donkey Kong. In a 2D platformer video game a player controls a character navigating a two dimensional environment. This typically involves moving right, left, up, or down.
