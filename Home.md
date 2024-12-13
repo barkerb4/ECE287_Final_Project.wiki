@@ -41,7 +41,7 @@ Our gameDesign module was the next module we implemented. We coupled this module
 
 To move our character our idea was once one of the KEY values were hit we would update the idx_location value by NOT SURE -> “1’b1” and this would move our pixel the direction desired. Then once you exit the directional part of the FSM you enter the Clear part where the value for your last idx_location is changed to the background color black. Then our program would move to the next part of the FSM WRITE which should move the shape_location and then it would write a new pixel updating our pixel location on the VGA screen. You would repeat this process until you get to the goal area at the end of the maze. 
 
-In our code we were able to move our pixel for the first cycle and then once we go to move for the second direction our file goes either into a full 
+In our code we were able to move our pixel for the first cycle and then once we go to move for the second direction our file goes either into a full NOT FINISHED
 
 
 ## Results 
