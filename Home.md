@@ -33,7 +33,7 @@ We continued to debug the snowflake error and we were not able to fix the bug in
 
 Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
 
-We spent roughly 10 hours attempting to debug this error. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. 
+We spent roughly 10 hours attempting to debug this error. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
 #### Module Maze Solver
 hkgckc
 ## Future Directions 
