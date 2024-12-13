@@ -2,25 +2,23 @@
 ECE 287 Final Project for Jamieson's Section C  
 **Authors: Drew Zabkar ('27) & Ben Barker ('25)**  
 ## Project Description  
-Our project attempts to implement a VGA output that displays a character that changes position through a Finite State Machine that implements a VGA Driver. The character must jump on platforms to reach the top and win the game. The project is not working in its current state. At this point we are unable to figure out how to properly use the VGA driver to change the position of our shape accurately. 
+Our project attempts to implement a VGA output that dynamically displays a character, with its position controlled by a Finite State Machine driving the VGA interface. The character is meant to navigate a maze to win the game.  
 
-We were unable to create our original game design so we began a new project which still a 2D platformer game. The revised design involved a maze solving game where the player must navigate throughout the maze avoiding barrier and reach the end goal and to complete the game.
 ## Background Information
-Initially, we wanted to recreate the game 2D platformer Donkey Kong. In a 2D platformer video game a player controls a character navigating a two dimensional environment. This typically involves moving right, left, up, or down. 
-
-Since we could not get the Donkey Kong game to work. We decided to move on and create a maze solver game. You will still be using a two dimensional environment where you move left, right, up and down.
+We were inspired by the 2D platformer Donkey Kong. In a 2D platformer, a player controls a character navigating a two-dimensional environment. This typically involves moving right, left, up, or down. We opted for a game where a 1-pixel character would navigate a maze. The project is not working in its current state.  
 
 ## Design 
 Below is is chromatically listed the order that we created various parts of our projects. References are cited where applicable.  
 ### VGA Frame driver
-We used a MATLAB image to .mif converter file to convert our initial game image to a .mif file. We then use the VGA Frame driver borrowed from Dr. Peter Jamieson's VGA examples in the files section on Canvas to display our image to the screen. This worked very well and we were able write the file to the screen accurately. Below is an image of a the first photo we were able to load to the project.  
+We used a MATLAB image to .mif converter file to convert our initial game image to a .mif file. We then use the VGA Frame driver borrowed from Dr. Peter Jamieson's VGA examples in the files section on Canvas to display our initial image to the screen. Below is an image of one image we wrote to the screen.
 
-![Image of our first write to screen](https://github.com/user-attachments/assets/7d5ad364-64fa-401b-a988-1288a8b59c01)
+![Image of our first write to screen](https://github.com/user-attachments/assets/7d5ad364-64fa-401b-a988-1288a8b59c01)  
+
 
 
 ### gameDesign 
 #### Donkey Kong  
-Our gameDesign module was the next module we implemented. We coupled this module with an instance of the VGA Driver module in order to attempt to move the character in the bottom left corner. We implemented the use of KEY[1] as move right, KEY[2] as move left and KEY[3] as jump. 
+Our gameDesign module was the next module we implemented. We coupled this module with an instance of the VGA Driver module to attempt to move the character in the bottom left corner. We implemented the use of KEY[1] as move right, KEY[2] as move left, and KEY[3] as jump. 
 ![](image_2_snowflake_error.jpeg)
 We ran into issues updating our character position to make it move right, left and up. When we pressed a key value we ran into various different errors. Below is what we called a "snowflake error" and the linked video is the snowflake error when the button is pressed.  
 
