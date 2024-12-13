@@ -25,7 +25,7 @@ Video of snowflake error:https://youtube.com/shorts/Mf3VEGRfhZM
 To move our character our idea was once one of the KEY values were hit we would update the idx_location value by NOT SURE -> “1’b1” and this would move our pixel the direction desired. Then once you exit the directional part of the FSM you enter the Clear part where the value for your last idx_location is changed to the background color black. Then our program would move to the next part of the FSM WRITE which should move the shape_location and then it would write a new pixel updating our pixel location on the VGA screen. You would repeat this process until you get to the goal area at the end of the maze.   
 
 Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
-### We also used a delay module in our design. This delayed for 10000000 clock cycles so that way the image did not move too fast. This did not help as we still had pixels flying across the screen.  
+We also used a delay module in our design. This delayed for 10000000 clock cycles so that way the image did not move too fast. This did not help as we still had pixels flying across the screen.  
 
 ### Debugging  
 
