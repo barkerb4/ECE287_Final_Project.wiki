@@ -10,17 +10,13 @@ We were inspired by the 2D platformer Donkey Kong. In a 2D platformer, a player 
 ## Design 
 Below is is chromatically listed the order that we created various parts of our projects. References are cited where applicable.  
 ### VGA Frame driver
-We used a MATLAB image to .mif converter file to convert our initial game image to a .mif file. We then use the VGA Frame driver borrowed from Dr. Peter Jamieson's VGA examples in the files section on Canvas to display our initial image to the screen. Below is an image of one image we wrote to the screen.
+We used a MATLAB image to .mif converter file to convert our initial game image to a .mif file. We then use the VGA Frame driver borrowed from Dr. Peter Jamieson's VGA examples in the files section on Canvas to display our initial image to the screen. Below is one of the images we wrote to the screen.
 
-![Image of our first write to screen](https://github.com/user-attachments/assets/7d5ad364-64fa-401b-a988-1288a8b59c01)  
-
-
-
-### gameDesign 
-#### Donkey Kong  
-Our gameDesign module was the next module we implemented. We coupled this module with an instance of the VGA Driver module to attempt to move the character in the bottom left corner. We implemented the use of KEY[1] as move right, KEY[2] as move left, and KEY[3] as jump. 
-![](image_2_snowflake_error.jpeg)
-We ran into issues updating our character position to make it move right, left and up. When we pressed a key value we ran into various different errors. Below is what we called a "snowflake error" and the linked video is the snowflake error when the button is pressed.  
+### Game Module  
+We used gameModule to implement the movement of the character. This module implements a Finite State machine to update the character's position. The idea here was to change the color of the original position of the character to the background color. Increment the character position, and then update the pixel of the new character position to the color of the character. This section of our project is not currently working. Below is an image of what happens when we attempt to move the character.  
+ 
+![initial_display](https://github.com/user-attachments/assets/d3023127-63e8-47bd-b7e0-bcf235d842f9)
+ 
 
 ![image_2_snowflake_error](https://github.com/user-attachments/assets/6537eeb1-e8f2-45d3-a7f1-b10958b57a88)
 
