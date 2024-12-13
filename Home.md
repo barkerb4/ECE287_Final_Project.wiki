@@ -1,6 +1,6 @@
 # 2-D Platformer Video Game 
 ECE 287 Final Project for Jamieson's Section C  
-**Authors: Drew Zabkar ('27) & Ben Barker ('24)**  
+**Authors: Drew Zabkar ('27) & Ben Barker ('25)**  
 ## Project Description  
 Our project attempts to implement a VGA output that displays a character that changes position through a Finite State Machine that implements a VGA Driver. The character must jump on platforms to reach the top and win the game. The project is not working in its current state. At this point we are unable to figure out how to properly use the VGA driver to change the position of our shape accurately. 
 
