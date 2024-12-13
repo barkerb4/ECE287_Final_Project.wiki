@@ -19,7 +19,7 @@ We used a MATLAB image to .mif converter file to convert our initial game image 
 
 
 ### gameDesign 
-#### Module Donkey Kong  
+#### Donkey Kong  
 Our gameDesign module was the next module we implemented. We coupled this module with an instance of the VGA Driver module in order to attempt to move the character in the bottom left corner. We implemented the use of KEY[1] as move right, KEY[2] as move left and KEY[3] as jump. 
 ![](image_2_snowflake_error.jpeg)
 We ran into issues updating our character position to make it move right, left and up. When we pressed a key value we ran into various different errors. Below is what we called a "snowflake error" and the linked video is the snowflake error when the button is pressed.  
@@ -36,7 +36,7 @@ Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
 After we tried to change the wait time and speed and it wasn't successful we tried to change our FSM and we could not complete the design. We talk ed with Peter Jamison and he pointed out our issue of trying to use the location from the mif file to update our screen. Instead we were supposed to use the memory instead the memory initialization file. We had discrepancies between these two things. After this we continued to debug and were not successful 
 
 We spent roughly 15 hours attempting to debug these errors. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
-#### Module Maze Solver
+#### Maze Solver
 hkgckc
 ## Future Directions 
 this is where we can write how someone could potentially fix our project 
