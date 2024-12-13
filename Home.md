@@ -32,10 +32,10 @@ Video of snowflake error:https://youtube.com/shorts/Mf3VEGRfhZM
 We continued to debug the snowflake error and we were not able to fix the bug in our code. The first thing we tried to do was to increase the wait time in our code because we believed our code was running to fast and this caused our program to show the snowflake screen. This method did not solve our issue but instead caused a single pixel to move around our screen very quickly. You can see the video of the pixel moving quickly linked below. 
 
 Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
- 
-WRITE ABOUT NEXT STEP BEFORE MAZE, potentially up till he tells us what we were doing wrong friday morning.
 
-We spent roughly 10 hours attempting to debug this error. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
+After we tried to change the wait time and speed and it wasn't successful we tried to change our FSM and we could not complete the design. We talk ed with Peter Jamison and he pointed out our issue of trying to use the location from the mif file to update our screen. Instead we were supposed to use the memory instead the memory initialization file. We had discrepancies between these two things. After this we continued to debug and were not successful 
+
+We spent roughly 15 hours attempting to debug these errors. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we created a brand new gameDesgin and began our maze solver design
 #### Module Maze Solver
 hkgckc
 ## Future Directions 
