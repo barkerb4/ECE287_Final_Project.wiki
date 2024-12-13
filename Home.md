@@ -33,9 +33,11 @@ Video of pixel moving very quickly: https://youtube.com/shorts/T5bwsJBO7bI
 
 We spent roughly 15 hours attempting to debug these errors. We thought this could be because the write signal was remaining on. We turned this signal off throughout the entire module. This did not resolve the error. Since we were unable to fix this error we adjusted our gameDesgin code and began our maze solver design  
 
-In our code we were able to move our pixel for the first cycle and then once we go to move for the second direction our file goes either into a full white screen or a snowflake screen. We ran out of time in our design so this project is not complete and needs further work.
+In our code we were able to move our pixel for the first cycle and then once we go to move for the second direction our file goes either into a full white screen or a snowflake screen. We ran out of time in our design so this project is not complete and needs further work. The video linked below is the final working video of our design.
+
 Video of maze attempt : https://youtu.be/1HNXlrGg1xA 
 ## Results 
+In conclusion, our design faced significant challenges and did not function as intended. While we successfully displayed static images on the VGA, further functionality proved difficult to achieve due to numerous bugs in our code and files. Substantial improvements and debugging are required to transform this project into a fully operational game.
 
 ## Potential Solution
 The primary issue with the maze was that the pixel movement did not function as intended. A potential solution would be to continue debugging the idx_location variable and carefully examine its boundaries to ensure there are no invalid memory updates causing the error. This approach could help pinpoint and resolve the underlying issue.
